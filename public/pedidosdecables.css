@@ -1,0 +1,105 @@
+/* Reset básico */
+body, h1, input, button {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Estilo general del cuerpo */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column; /* Asegura que todo esté apilado verticalmente */
+  height: 100vh;
+  margin: 0;
+}
+
+/* Contenedor del formulario */
+.form-container {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;  /* Asegura que todo esté centrado verticalmente */
+  margin-bottom: 20px; /* Añadido margen inferior para separar de las alertas */
+}
+
+/* Título */
+.form-container h1 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Input de texto */
+.text-input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+/* Grupo de botones */
+.button-group {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+/* Botones */
+.btn {
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin: 0 5px;
+}
+
+.btn.solicitar {
+  background-color: #007bff;
+  color: white;
+}
+
+.btn.solicitar:hover {
+  background-color: #0056b3;
+}
+
+.btn.entregado {
+  background-color: #28a745;
+  color: white;
+}
+
+.btn.entregado:hover {
+  background-color: #1e7e34;
+}
+
+/* Contenedor de alertas */
+.alert-container {
+  margin-top: 20px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background-color: #fdf4e3;
+  width: 300px; /* Mantener el mismo ancho que el formulario */
+  text-align: center; /* Asegura que el texto dentro del contenedor esté centrado */
+}
+
+/* Estilo del label de alertas */
+.alert-label {
+  color: #d9534f; /* Rojo para alertas */
+  font-weight: bold;
+  font-size: 16px;
+}

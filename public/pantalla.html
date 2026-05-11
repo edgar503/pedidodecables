@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nueva Solicitud</title>
+    <link rel="stylesheet" href="pantalla.css">
+    <style>
+        .hidden {
+            display: none !important;
+        }
+        .mensaje-sin-pedidos {
+            text-align: center;
+            font-size: 24px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 id="titulo" style="display:none;">NUEVA SOLICITUD</h1>
+        </header>
+    
+        <main id="main-content">
+            <div id="sin-pedidos" class="mensaje-sin-pedidos hidden">
+                SIN PEDIDOS DISPONIBLES
+                <div class="lupa"></div>
+            </div>
+            <table id="tabla-pedidos">
+                <thead>
+                    <tr>
+                        <th>Maquina</th>
+                        <th>Article Code</th>
+                        <th>CALIBRE</th>
+                        <th>TIPO</th>
+                        <th></th>
+                        <th></th>
+                        <th></th>
+                        <th>POSICION</th>
+                    </tr>
+                </thead>
+                <tbody id="pedidos-body"></tbody>
+            </table>
+        </main>
+    
+        <footer>
+            <div class="branding">
+                <div class="mensajes">
+                    <p id="mensaje">★★★ TEXTO DE PRUEBA ★★★</p>
+                </div>
+            </div>
+        </footer>
+    </div> <!-- Aquí cierra .container -->
+    
+    <div id="video-container" class="hidden">
+        <video id="video-player" autoplay muted></video>
+    </div>
+    
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="pantalla.js"></script>
+</body>
+</html>

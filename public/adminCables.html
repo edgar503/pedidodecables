@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Gestión de Cables</title>
+  <link rel="stylesheet" href="adminCables.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Gestión de Cables</h1>
+
+    <div class="acciones">
+      <div class="seccion">
+        <label for="excelInput" class="btn">Subir Excel</label>
+        <input type="file" id="excelInput" accept=".xlsx,.xls">
+      </div>
+
+      <div class="seccion">
+        <button id="borrarBD" class="btn rojo">Borrar Base de Datos</button>
+      </div>
+
+      <div class="seccion anuncio">
+        <input type="text" id="nuevoAnuncio" placeholder="Escribe un anuncio...">
+        <button id="agregarAnuncio" class="btn">Agregar Anuncio</button>
+       
+      </div>
+    </div>
+
+    <div class="visual">
+      <div class="panel">
+        <h2>Anuncios</h2>
+        <ul id="listaAnuncios"></ul>
+      </div>
+
+      <div class="panel grande">
+        <h2>Base de Datos</h2>
+        <table id="tablaDatos">
+          <thead>
+            <tr><th>SAP</th><th>ARTICLE</th><th>CALIBRE</th><th>COLOR</th><th>BASE</th><th>FRANJA</th><th>TIPO</th><th>POSICION</th></tr>
+          </thead>
+          <tbody>
+         
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+   <script src="adminCables.js" defer></script>
+</body>
+</html>

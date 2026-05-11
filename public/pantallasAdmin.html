@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Administración de Videos y Anuncios</title>
+  <link rel="stylesheet" href="pantallasAdmin.css">
+  <script src="pantallasAdmin.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Administración de Videos y Anuncios Pantallas Mae</h1>
+    
+    <!-- Sección de Videos -->
+    <section id="videos-section">
+      <h2>Videos Disponibles</h2>
+      
+      <!-- Formulario para subir video -->
+      <div class="upload-form">
+        <form id="uploadForm" enctype="multipart/form-data">
+          <input type="file" name="video" accept="video/*" required>
+          <br>
+          <button type="submit">Cargar Video</button>
+        </form>
+      </div>
+      
+      <!-- Lista de videos -->
+      <ul id="videoList" class="item-list"></ul>
+      
+      <!-- Botón para borrar video seleccionado -->
+      <div class="actions">
+        <button id="deleteButton">Borrar Video Seleccionado</button>
+      </div>
+    </section>
+    
+    <hr>
+    
+    <!-- Sección de Anuncios -->
+    <section id="anuncios-section">
+      <h2>Anuncios Disponibles</h2>
+      
+      <!-- Formulario para agregar anuncio -->
+      <div class="upload-form">
+        <form id="anuncioForm">
+          <input type="text" name="anuncio" placeholder="Escribe el anuncio" required>
+          <br>
+          <button type="submit">Agregar Anuncio</button>
+        </form>
+      </div>
+      
+      <!-- Lista de anuncios -->
+      <ul id="anuncioList" class="item-list"></ul>
+      
+      <!-- Botón para borrar anuncio seleccionado -->
+      <div class="actions">
+        <button id="deleteAnuncioButton">Borrar Anuncio Seleccionado</button>
+      </div>
+    </section>
+  </div>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulario de Solicitud</title>
+  <link rel="stylesheet" href="pedidosdecables.css">
+  
+  <script src="pedidosdecable.js"></script>
+</head>
+<body>
+  <div class="form-container">
+    <h1>SOLICITAR CABLES</h1>
+    <input type="text" placeholder="Ingresa 6 dígitos..." class="text-input">
+    <div class="button-group">
+      <button class="btn solicitar" >Solicitar</button>
+      <button class="btn entregado" >Entregado</button>
+    </div>
+    <div class="result-container">
+      <p class="result-text"></p>
+    </div>
+  </div>
+
+  
+  <div class="alert-container">
+    <label id="alert-label" style="visibility: hidden; color: red;"></label>
+  </div>
+    <footer>
+      <a href="#" id="cerosLink" target="_blank">Sistema de Ceros</a>
+    </footer>
+</body>
+</html>

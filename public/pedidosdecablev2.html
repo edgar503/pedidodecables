@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema de Solicitud de Cables</title>
+  <link rel="stylesheet" href="pedidosdecablesv2.css">
+  <script src="pedidosdecablev2.js" defer></script>
+</head>
+<body>
+  <div class="page-container">
+    <!-- Modal de Bienvenida -->
+    <div class="modal-overlay" id="welcomeModal">
+      <div class="modal-content">
+        <h2>¡Bienvenido!</h2>
+        <p>Por favor, selecciona una máquina para continuar</p>
+        <div class="select-wrapper">
+          <select class="machine-select" id="machineSelect">
+            <option value="">-- Selecciona una máquina --</option>
+            <option value="M01-KX">M01-KX</option>
+            <option value="M02-KX">M02-KX</option>
+            <option value="M03-KX">M03-KX</option>
+            <option value="M04-KX">M04-KX</option>
+            <option value="M05-KX">M05-KX</option>
+            <option value="M06-KX">M06-KX</option>
+            <option value="M07-KX">M07-KX</option>
+            <option value="M08-KX">M08-KX</option>
+            <option value="M09-KX">M09-KX</option>
+            <option value="M10-KX">M10-KX</option>
+            <option value="M11-KX">M11-KX</option>
+            <option value="M12-KX">M12-KX</option>
+            <option value="M13-KX">M13-KX</option>
+            <option value="M15-AC">M15-AC</option>
+            <option value="M16-AC">M16-AC</option>
+            <option value="M17-AC">M17-AC</option>
+            <option value="M18-AC">M18-AC</option>
+            <option value="M19-KX">M19-KX</option>
+            <option value="M20-KX">M20-KX</option>
+            <option value="M21-KX">M21-KX</option>
+            <option value="M22-CC">M22-CC</option>
+            <option value="M23-CC">M23-CC</option>
+            <option value="M24-CC">M24-CC</option>
+            <option value="M25-CC">M25-CC</option>
+            <option value="M26-CC">M26-CC</option>
+            <option value="M27-CC">M27-CC</option>
+            <option value="M28-CC">M28-CC</option>
+            <option value="M29-CC">M29-CC</option>
+            <option value="M30-CC">M30-CC</option>
+            <option value="M31-CC">M31-CC</option>
+            <option value="M32-SC">M32-SC</option>
+            <option value="M33-SC">M33-SC</option>
+            <option value="M34-KX">M34-KX</option>
+            <option value="M35-KX">M35-KX</option>
+            <option value="M36-CC">M36-CC</option>
+            <option value="M37-CC">M37-CC</option>
+            <option value="M38-CC">M38-CC</option>
+            <option value="M39-CC">M39-CC</option>
+            <option value="M40-CC">M40-CC</option>
+            <option value="M41-CC">M41-CC</option>
+            <option value="M42-CC">M42-CC</option>
+            <option value="M43-CC">M43-CC</option>
+            <option value="M44-CC">M44-CC</option>
+            <option value="M45-CC">M45-CC</option>
+            <option value="M46-SC">M46-SC</option>
+            <option value="M47-AC">M47-AC</option>
+            <option value="M48-AC">M48-AC</option>
+            <option value="M49-AC">M49-AC</option>
+            <option value="M50-AC">M50-AC</option>
+            <option value="M51-CC">M51-CC</option>
+            <option value="M52-CC">M52-CC</option>
+            <option value="M53-CC">M53-CC</option>
+            <option value="M54-CC">M54-CC</option>
+            <option value="M55-KX">M55-KX</option>
+          </select>
+        </div>
+        <button class="confirm-btn" id="confirmBtn" disabled>Continuar</button>
+      </div>
+    </div>
+
+    <!-- Contenedor Principal -->
+    <div class="main-container" id="mainContainer">
+      <div class="machine-indicator">
+        <span>Máquina: <strong id="selectedMachine">-</strong></span>
+        <button class="change-machine-btn" id="changeMachineBtn">Cambiar</button>
+      </div>
+
+      <div class="form-container">
+        <h1>SOLICITAR CABLES</h1>
+        <input type="text" placeholder="Ingresa 6 dígitos..." class="text-input" id="cableInput" maxlength="6">
+        <div class="button-group">
+          <button class="btn solicitar" id="solicitarBtn" disabled>Solicitar</button>
+          <button class="btn entregado" id="entregadoBtn" disabled>Entregado</button>
+        </div>
+        <div class="result-container">
+          <p class="result-text" id="resultText">Presiona ENTER después de ingresar el código...</p>
+        </div>
+        <div class="alert-container">
+          <label id="alert-label" class="hidden"></label>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <a href="#" id="cerosLink" target="_blank">Sistema de Ceros</a>
+    </footer>
+  </div>
+</body>
+</html>

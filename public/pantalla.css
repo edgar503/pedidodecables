@@ -1,0 +1,221 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #000028; 
+    color: black;
+    font-weight: bold;
+}
+
+.container {
+    height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+header {
+    height: 90px;              /* AJUSTA aquí si quieres más */
+    min-height: 90px;
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #000034;
+}
+
+header h1 {
+    font-size: 3rem;
+    margin: 0;
+    padding: 0;
+    line-height: 1;
+    color: yellow;
+}
+
+
+main {
+    flex: 1;
+    background-color: white;
+    /* ELIMINA: height: 550px; */
+    padding: 10px;
+    overflow: auto; /* Por si la tabla es muy grande */
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 3rem;
+}
+
+table th,
+table td {
+    border: 1px solid black;
+    text-align: center;
+    padding: 8px;
+}
+
+table thead th {
+    background-color: black;
+    font-weight: bold;
+    color: white;
+}
+
+.color-block {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 1px solid white;
+    margin-right: 2px;
+}
+
+.color-block.brown {
+    background-color: brown;
+}
+
+.color-block.green {
+    background-color: green;
+}
+
+footer {
+    background-color: #000034;
+    padding: 10px;
+    width: 100%;
+    box-sizing: border-box;
+    flex-shrink: 0;   /* CLAVE */
+}
+
+.branding {
+    width: 100%;
+    overflow: hidden;
+}
+.mensajes {
+    font-size: 2rem;
+    color: greenyellow;
+    width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+    position: relative;
+}
+
+.mensajes p {
+    display: inline-block;
+    padding-left: 100%;
+    animation: scroll-text 20s linear infinite;
+    margin: 0;
+    white-space: nowrap;
+}
+
+@keyframes scroll-text {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+footer .time {
+    font-size: 2rem;
+    text-align: end;
+    color: greenyellow;
+}
+
+@keyframes parpadeo {
+    0% { opacity: 1; }
+    50% { opacity: 0; }
+    100% { opacity: 1; }
+}
+
+#titulo.parpadeo {
+    animation: parpadeo 2s infinite;
+}
+
+#mensaje {
+    transition: opacity 0.5s ease-in-out;
+}
+
+.fade-out {
+    opacity: 0;
+}
+
+.ContenedorVideo {
+    display: none; 
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    z-index: 9999;
+}
+
+#video-player {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+}
+
+#video-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: black;
+    z-index: 9999;
+}
+
+#video-player {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.mensaje-sin-pedidos {
+    text-align: center;
+    font-size: 60px !important;
+    height: 200px;
+    font-weight: bold;
+    color: white;
+    background-color: #eb7c14; 
+    padding: 40px;
+    border-radius: 10px;
+    margin-top: 100px;
+    animation: parpadeo 1.5s infinite;
+}
+
+.lupa {
+    position: relative;
+    width: 60px;
+    height: 60px;
+    margin: 30px auto 0;
+    border: 6px solid black;
+    border-radius: 50%;
+    animation: movimientoCuadrado 4s linear infinite;
+}
+
+.lupa::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    right: -10px;
+    width: 30px;
+    height: 6px;
+    background: black;
+    transform: rotate(45deg);
+    transform-origin: top left;
+    border-radius: 3px;
+}
+
+@keyframes movimientoCuadrado {
+    0%   { transform: translate(0, 0); }
+    25%  { transform: translate(60px, 0); }
+    50%  { transform: translate(60px, 60px); }
+    75%  { transform: translate(0, 60px); }
+    100% { transform: translate(0, 0); }
+}
+
+.hidden {
+    display: none !important;
+}
